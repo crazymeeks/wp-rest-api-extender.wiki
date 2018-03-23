@@ -33,4 +33,18 @@ $route = new WPRoute();
 $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'MyPluginNameSpace'], function($route){
    $route->get('/users', 'User@method');
 });
+
+// pass the route to the Extender
+new Extender($route);
+
+// The User class
+namespace MyPluginNameSpace;
+
+class User
+{
+   public function method(\WP_REST_Request)
+   {
+        return new \WP_REST_Response('success', 200);
+   }
+}
 ```
