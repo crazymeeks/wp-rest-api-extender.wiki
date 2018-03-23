@@ -62,3 +62,5 @@ $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function
 	$route->get('/anotherauthor', 'Author@getRoute');
 });
 ```
+Routes method supported:  
+post, put, delete, & patch
