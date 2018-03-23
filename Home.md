@@ -20,6 +20,17 @@
 <?php
 use Crazymeeks\WP\Foundation\Route\WPRoute;
 use Crazymeeks\WP\Foundation\WPRestExtender\Extender;
+```
+2. Instantiate WPRoute and define your routes  
+```php
+<?php
+use Crazymeeks\WP\Foundation\Route\WPRoute;
+use Crazymeeks\WP\Foundation\WPRestExtender\Extender;
 
+$route = new WPRoute();
 
+// define your routes like this
+$route->group(['prefix' => 'myplugin/v1', 'namespace' => 'MyPluginNameSpace'], function($route){
+   $route->get('/users', 'User@method');
+});
 ```
