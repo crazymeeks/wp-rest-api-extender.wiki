@@ -9,3 +9,17 @@
 2. PSR-4  
 3. WordPress 4.9.x or latest  
 4. PHP5.6 or latest  
+
+**Installation:**  
+1. Install this plugin using composer: `composer require crazymeeks/wp-rest-api-extender dev-master`  
+2. After install type: `composer dump-autoload --optimize`  
+
+**Usage:**  
+1. Use the two classes
+```php
+<?php
+use Crazymeeks\WP\Foundation\Route\WPRoute;
+use Crazymeeks\WP\Foundation\WPRestExtender\Extender;
+
+
+```
