@@ -42,7 +42,7 @@ namespace MyPluginNameSpace;
 
 class User
 {
-   public function method(\WP_REST_Request)
+   public function method(\WP_REST_Request $request)
    {
         return new \WP_REST_Response('success', 200);
    }
