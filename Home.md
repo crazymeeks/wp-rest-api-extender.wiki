@@ -48,3 +48,17 @@ class User
    }
 }
 ```
+You can also do multiple groups:  
+```php
+$route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function($route){
+	$route->group(['prefix' => 'users'], function($route){
+		$route->group(['prefix' => 'nextlevel'], function($route){
+			$route->get('/author', 'Author@getRoute');
+			$route->get('/anotherauthor', 'Author@getRoute');
+		});
+	});
+
+	$route->get('/author', 'Author@getRoute');
+	$route->get('/anotherauthor', 'Author@getRoute');
+});
+```
