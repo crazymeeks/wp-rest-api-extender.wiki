@@ -10,6 +10,7 @@
 3. WordPress 4.9.x or latest  
 4. PHP5.6 or latest  
 5. WP Rest API v2(https://wordpress.org/plugins/rest-api/)  
+6. Your plugin must be in PSR-4 Coding Standard
 
 **Installation:**  
 1. Install this plugin using composer: `composer require crazymeeks/wp-rest-api-extender dev-master`  
@@ -25,18 +26,37 @@ use Crazymeeks\WP\Foundation\WPRestExtender\Extender;
 2. Instantiate WPRoute and define your routes  
 ```php
 <?php
+
+/**
+ * Plugin Name: Awesome Plugin
+ * Plugin URI: https://yourdomain.com
+ * Description: An awesome plugin for wordpress that do nothing
+ * Version: 1.0.0
+ * Author: Author name
+ * Author URI: https://yourdomain.com
+ * License: GPL2
+ */
+defined( 'ABSPATH' ) or die();
+
+require __DIR__ . '/vendor/autoload.php';
+
 use Crazymeeks\WP\Foundation\Route\WPRoute;
 use Crazymeeks\WP\Foundation\WPRestExtender\Extender;
 
-$route = new WPRoute();
+// make sure to call this
+add_action('plugins_loaded', 'bootstrap');
 
-// define your routes like this
-$route->group(['prefix' => 'myplugin/v1', 'namespace' => 'MyPluginNameSpace'], function($route){
-   $route->get('/users', 'User@method');
-});
+function bootstrap(){
+    $route = new WPRoute();
 
-// pass the route to the Extender
-new Extender($route);
+   // define your routes like this
+   $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'MyPluginNameSpace'], function($route){
+      $route->get('/users', 'User@method');
+   });
+
+   // pass the route to the Extender
+   new Extender($route);
+}
 
 // The User class
 namespace MyPluginNameSpace;
