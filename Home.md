@@ -89,8 +89,8 @@ $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function
 post, put, delete, & patch  
 
 ## Whitelisting  
-By default, this plugin automatically whitelisting when you define you routes.  
-If you wish you wish to whitelist additional routes, just call `whiteList()`.  
+By default, this plugin automatically whitelisting when your define routes.  
+If you wish to whitelist additional routes, just call `whiteList()` method.  
 This method accepts an array of routes to be whitelisted. See usage below:  
 ```php
 <?php
