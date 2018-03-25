@@ -57,7 +57,9 @@ function bootstrap(){
    // pass the route to the Extender
    new Extender($route);
 }
-
+```
+User class:  
+```php
 // The User class
 namespace MyPluginNameSpace;
 
