@@ -2,9 +2,9 @@
 
 
 ***
-## # This plugin is a wrapper for WordPress Rest Api.
+## This plugin is a wrapper for WordPress Rest Api.
 
-**Requirements:**  
+### Requirements:    
 1. Composer  
 2. PSR-4  
 3. WordPress 4.9.x or latest  
@@ -12,11 +12,11 @@
 5. WP Rest API v2(https://wordpress.org/plugins/rest-api/)  
 6. Your plugin must be in PSR-4 Coding Standard
 
-**Installation:**  
+### Installation:  
 1. Install this plugin using composer: `composer require crazymeeks/wp-rest-api-extender dev-master`  
 2. After install type: `composer dump-autoload --optimize`  
 
-**Usage:**  
+### Usage:  
 1. Use the two classes
 ```php
 <?php
@@ -71,7 +71,7 @@ class User
 ```
 > You route's endpoint is: /wp-json/myplugin/v1/users  
 
-## You can also do multiple groups:  
+### You can also do multiple groups:  
 ```php
 $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function($route){
 	$route->group(['prefix' => 'users'], function($route){
@@ -85,10 +85,10 @@ $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function
 	$route->get('/anotherauthor', 'Author@getRoute');
 });
 ```
-## Routes method supported:  
+### Routes method supported:  
 post, put, delete, & patch  
 
-## Whitelisting  
+### Whitelisting  
 By default, this plugin automatically whitelisting when your define routes.  
 If you wish to whitelist additional routes, just call `whiteList()` method.  
 This method accepts an array of routes to be whitelisted. See usage below:  
