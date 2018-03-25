@@ -69,6 +69,8 @@ class User
    }
 }
 ```
+> You route's endpoint is: /wp-json/myplugin/v1/users  
+
 You can also do multiple groups:  
 ```php
 $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function($route){
