@@ -3,7 +3,7 @@
 
 ***
 ## This plugin is a wrapper for WordPress Rest Api.
-
+**Please use release v1.0.0**  
 ### Requirements:    
 1. Composer  
 2. PSR-4  
