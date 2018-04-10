@@ -102,5 +102,5 @@ $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function
 });
 
 // the whitelisted routes
-$route->whiteList(['wp/v2/users/', 'wp/v2/posts']);
+$route->whiteList(['wp/v2/users', 'wp/v2/posts']);
 ```
