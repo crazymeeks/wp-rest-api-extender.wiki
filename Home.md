@@ -87,6 +87,23 @@ $route->group(['prefix' => 'myplugin/v1', 'namespace' => 'Mock\Route'], function
 	$route->get('/anotherauthor', 'Author@getRoute');
 });
 ```
+### Route Parameters
+```php
+<?php
+$route->get('/author/(?P<id>[a-zA-Z-0-9]+)', 'Author@getRoute');
+```
+You can catch this in getRoute() method using get_param() of WP_REST_Request class. get_param() also work with POST request.
+```php
+class Author
+{
+     public function getRoute(\WP_REST_Request $request)
+     {
+             // Get the id
+             $id = $request->get_param('id');
+     }
+}
+```
+To get all request parameters, use `get_params()`.  
 ### Routes method supported:  
 post, put, delete, & patch  
 
