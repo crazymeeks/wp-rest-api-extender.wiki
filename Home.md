@@ -13,7 +13,7 @@
 6. Your plugin must be in PSR-4 Coding Standard
 
 ### Installation:  
-1. Install this plugin using composer: `composer require crazymeeks/wp-rest-api-extender dev-master`  
+1. Install this package using composer: `composer require crazymeeks/wp-rest-api-extender`  
 2. After install type: `composer dump-autoload --optimize`  
 
 ### Usage:  
