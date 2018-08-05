@@ -70,8 +70,8 @@ class User
         return new \WP_REST_Response('success', 200);
    }
 }
-```
-> You route's endpoint is: /wp-json/myplugin/v1/users  
+```  
+Your route's endpoint is: /wp-json/myplugin/v1/users  
 
 ### You can also do multiple groups:  
 ```php
