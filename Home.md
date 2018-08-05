@@ -108,7 +108,7 @@ To get all request parameters, use `get_params()`.
 post, put, delete, & patch  
 
 ### Whitelisting  
-By default, this plugin automatically whitelisting when your define routes.  
+By default, this plugin automatically whitelisted all of your defined routes and blocked all remaining routes.  
 If you wish to whitelist additional routes, just call `whiteList()` method.  
 This method accepts an array of routes to be whitelisted. See usage below:  
 ```php
