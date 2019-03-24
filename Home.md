@@ -12,7 +12,6 @@
 3. WordPress 4.9.x or latest  
 4. PHP5.6 or latest  
 5. WP Rest API v2(https://wordpress.org/plugins/rest-api/)  
-6. Your plugin must be in PSR-4 Coding Standard
 
 ### Installation:  
 1. Install this package using composer: `composer require crazymeeks/wp-rest-api-extender`  
