@@ -1,9 +1,11 @@
 # Welcome to the wp-rest-api-extender wiki!
-
+**Release v1.0.0**  
 
 ***
+
 ## This plugin is a wrapper for WordPress Rest Api.
-**Current release v1.0.0**  
+
+
 ### Requirements:    
 1. Composer  
 2. PSR-4  
